@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "schemashift"
+version = "0.1.0"
+description = "Offline JSON-like schema inference and breaking-change detection"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Faizan Ali" }]
+keywords = ["schema", "json", "contracts", "compatibility", "ci"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/faizanali2k05/schemashift"
+Repository = "https://github.com/faizanali2k05/schemashift"
+Issues = "https://github.com/faizanali2k05/schemashift/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schemashift"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
